@@ -1,0 +1,152 @@
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(120deg, #f6d365, #fda085);
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  letter-spacing: 2px;
+}
+#studio-info {
+  font-size: 0.95em;
+  margin-top: 10px;
+  color: #f1f1f1;
+}
+
+/* Navigation Filters */
+nav {
+  text-align: center;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+nav button {
+  margin: 5px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  background: #ff7e5f;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+nav button.active,
+nav button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(45deg, #43e97b, #38f9d7);
+  color: #222;
+}
+
+/* About Section */
+.about {
+  padding: 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  color: white;
+}
+.about img {
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  border: 5px solid white;
+  margin-bottom: 15px;
+}
+.about h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+/* Gallery Layout */
+.gallery {
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.column {
+  flex: 1 1 250px;
+  max-width: 280px;
+  margin: 15px;
+}
+.column img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  transition: 0.4s ease;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+.column img:hover {
+  transform: scale(1.05);
+}
+
+/* Artwork Cards */
+.art-info {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  margin-top: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+.art-info:hover {
+  transform: translateY(-5px);
+}
+.art-info h4 {
+  margin: 10px 0 5px;
+  color: #333;
+  font-size: 1.2em;
+}
+.art-info p {
+  margin: 5px 0;
+  font-weight: bold;
+  color: #555;
+}
+.art-info button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.art-info button:hover {
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  transform: scale(1.05);
+}
+.art-info button:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+.sold {
+  color: red;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  margin-top: 30px;
+}
+
